@@ -1,15 +1,20 @@
-ReportUnit
+# ReportUnit - https://rudra7.github.io/reportunit/
 
 ReportUnit is a report generator for the test-runner family. It uses stock reports from NUnit, MSTest and Gallio and converts them into attractive HTML reports with dashboards.
+
 
 Samples:
 
 Folder - Executive Summary
 Folder - Single File
-File Level
+File Level ReportUnit \"path-to-folder\""
+
+[INFO] Usage 1:  ReportUnit \"path-to-folder\"" +
+                                               "\n[INFO] Usage 2:  ReportUnit \"input-folder\" \"output-folder\"" +
+                                               "\n[INFO] Usage 3:  ReportUnit \"input.xml\" \"output.html\"";
 Download Exe
 
-Download using this link.
+Download using this link. - https://goo.gl/OEewFS
 
 Usage: Building Folder-Level Summary
 
