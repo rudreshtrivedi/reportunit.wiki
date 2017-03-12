@@ -1,4 +1,6 @@
-# ReportUnit - https://rudra7.github.io/reportunit/
+# ReportUnit
+
+https://rudra7.github.io/reportunit/
 
 ReportUnit is a report generator for the test-runner family. It uses stock reports from NUnit, MSTest and Gallio and converts them into attractive HTML reports with dashboards.
 
